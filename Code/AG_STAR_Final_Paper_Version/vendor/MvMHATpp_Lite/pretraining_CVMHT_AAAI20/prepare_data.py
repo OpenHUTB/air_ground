@@ -5,7 +5,8 @@ from pathlib import Path
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parent/'code'))
-from common import BASE, ROOT, read, save_json, sha
+from common import BASE, ROOT, load_split, read, save_json, sha
+from ag_star.paths import PROJECT_ROOT, dataset_root
 
 HELD_OUT = {
     'canteen': 'V0-S_canteen_1-G_3',
@@ -24,6 +25,14 @@ def scene_of(name):
 
 
 def main():
+    current = ROOT/'data/dataset_split.json'
+    if current.exists():
+        checked = load_split()
+        assert checked['test'] == list(HELD_OUT.values())
+        assert checked['train'] == [g['name'] for g in checked['groups'] if g['name'] not in checked['test']]
+        print('Existing fixed split verified:', current)
+        return
+    annotation_dir = dataset_root(PROJECT_ROOT, 'CVMHT_AAAI20') / 'annotations'
     source_root = BASE/'experiment_results/CVMHT_AAAI20_ablation'
     manifest = read(source_root/'dataset_split.json')
     catalog = read(source_root/'data_adapter/image_hashes.json')
@@ -32,26 +41,16 @@ def main():
     test = list(HELD_OUT.values())
     train = [g['name'] for g in groups if g['name'] not in test]
     assert len(groups) == 15 and len(train) == 10 and len(test) == 5
-    current = ROOT/'data/dataset_split.json'
-    if current.exists():
-        old = read(current)
-        assert old['train'] == train and old['test'] == test
-        for g in old['groups']:
-            for stream in g['streams'].values():
-                assert sha(stream['annotation']) == stream['annotation_sha256']
-        print('Existing fixed split verified:', current)
-        return
     hashes = {'train': defaultdict(list), 'test': defaultdict(list)}
     for g in groups:
         split = 'test' if g['name'] in test else 'train'
         g['split'] = split
         g['scene'] = scene_of(g['name'])
         for camera, stream in g['streams'].items():
-            original = Path(stream['annotation'])
-            assert sha(original) == stream['annotation_sha256']
-            local = ROOT/'data/annotations'/original.name
-            local.write_bytes(original.read_bytes())
-            stream['annotation'] = str(local)
+            local = annotation_dir / f"{g['name']}_{camera}.txt"
+            if not local.is_file() or sha(local) != stream['annotation_sha256']:
+                raise ValueError(f'Check {local} or run python run.py prepare-cvmht first.')
+            stream['annotation'] = local.relative_to(PROJECT_ROOT).as_posix()
             image_dir = Path(stream['image_directory'])
             actual = sorted(int(p.stem) for p in image_dir.glob('*.jpg'))
             assert actual == list(range(1, g['frames']+1))
@@ -89,7 +88,7 @@ def main():
     summary += ['', f"训练：10 组、{result['training_synchronized_frames']} 个同步帧位置、16800 张图像；测试：5 组、{result['test_synchronized_frames']} 个同步帧位置、6600 张图像。",
                 f'训练测试精确共享 {len(shared)} 个图像 SHA256，影响 {len(windows)} 个训练同步窗口，已按用户明确要求保留。不能将这种划分称为无图像重合的泛化测试。',
                 '没有另取验证集，不按测试集选择最佳轮次，训练默认保存最终轮权重。原始数据、旧权重和旧Experiment_Results不作修改。',
-                '图像路径沿用本地 frame_sel；标注已复制到本文件夹 data/annotations，连续局部帧号为 1..N。',
+                '图像路径沿用本地 frame_sel；标注位于 Data/CVMHT_AAAI20/annotations，连续局部帧号为 1..N。',
                 '预训练、微调的数据加载器仅索引 train 清单，test 不作为额外训练样本；图像内容共享问题已在上面单独记录。']
     (ROOT/'dataset_split.md').write_text('\n'.join(summary)+'\n', encoding='utf-8')
     print('Prepared:', current)

@@ -9,7 +9,7 @@ import numpy as np
 import torch
 from PIL import Image
 
-from ag_star.runtime import TRAINING, tracker_api, read, sha
+from ag_star.runtime import tracker_api, read, sha
 
 SMOKE_FRAMES = 24
 from datasets.windows import Windows
@@ -185,13 +185,9 @@ def cvmht_sets(manifest, root, smoke, *, holdout_validation=True):
             raise ValueError(f"Unexpected CVMHT camera list: {name}")
         group["streams"] = {camera: group["streams"][camera] for camera in ("top", "hor")}
         for camera, stream in group["streams"].items():
-            annotation = root.parent / "annotations" / f"{name}_{camera}.txt"
-            # Keep existing installations with the bundled CVMHT labels usable.
+            annotation = root / "annotations" / f"{name}_{camera}.txt"
             if not annotation.is_file():
-                previous = TRAINING / "data/annotations" / annotation.name
-                if not previous.is_file():
-                    raise FileNotFoundError(f"Missing {annotation}. Run python run.py prepare-cvmht first.")
-                annotation = previous
+                raise FileNotFoundError(f"Missing {annotation}. Run python run.py prepare-cvmht first.")
             if sha(annotation) != stream["annotation_sha256"]:
                 raise ValueError(f"CVMHT annotation hash mismatch: {annotation}")
             candidates = [root / name / name / "frame_sel" / camera, root / name / "frame_sel" / camera]

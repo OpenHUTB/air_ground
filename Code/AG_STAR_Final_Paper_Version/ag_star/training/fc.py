@@ -58,9 +58,9 @@ def validate_fc_checkpoint(checkpoint, protocol, epochs=None):
     recorded = checkpoint.get("protocol", {})
     expected = dict(protocol)
     dataset = protocol["dataset"]
-    if dataset in LEGACY_MANIFESTS and expected["manifest_sha256"] == MANIFESTS[dataset][1]:
-        if recorded.get("manifest_sha256") == LEGACY_MANIFESTS[dataset]:
-            expected["manifest_sha256"] = LEGACY_MANIFESTS[dataset]
+    if (dataset in LEGACY_MANIFESTS and expected["manifest_sha256"] == MANIFESTS[dataset][1]
+            and recorded.get("manifest_sha256") in LEGACY_MANIFESTS[dataset]):
+        expected["manifest_sha256"] = recorded["manifest_sha256"]
     # The original FC checkpoint stores the upstream objective identifier.
     if (expected.get("training") == "baseline_objective_all_available_views"
             and recorded.get("training") == "lite_objective_all_available_views"):

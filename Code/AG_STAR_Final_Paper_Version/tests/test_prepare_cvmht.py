@@ -11,7 +11,7 @@ from unittest.mock import patch
 from zipfile import ZipFile
 
 from ag_star import prepare_cvmht
-from run import parse_args
+from run import main, parse_args
 
 
 class AnnotationTests(unittest.TestCase):
@@ -20,6 +20,17 @@ class AnnotationTests(unittest.TestCase):
         expected = b"4,1,20,30,4,7,-1,-1,-1,-1\r\n8,6,3,6,12,11,-1,-1,-1,-1\r\n"
         self.assertEqual(prepare_cvmht.convert_annotation(data), expected)
         self.assertEqual(parse_args(["prepare-cvmht"]).command, "prepare-cvmht")
+
+    def test_cli_keeps_annotations_under_dataset_with_default_and_custom_archive(self):
+        with TemporaryDirectory() as tmp, patch.object(prepare_cvmht, "prepare_annotations") as prepare:
+            project = Path(tmp).resolve()
+            dataset = project / "Data" / "CVMHT_AAAI20"
+            args = ["prepare-cvmht", "--project-root", str(project)]
+            self.assertEqual(main(args), 0)
+            prepare.assert_called_once_with(dataset / "GT_txt.zip", dataset / "annotations")
+            custom = project / "other.zip"
+            self.assertEqual(main(args + ["--archive", str(custom)]), 0)
+            prepare.assert_called_with(custom, dataset / "annotations")
 
     def test_validates_every_file_before_writing_and_preserves_existing_labels(self):
         raw = b"1,0,1,2,3,4,-1,-1,-1,-1\n"

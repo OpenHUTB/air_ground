@@ -10,7 +10,7 @@
 python -B run.py prepare-cvmht
 ```
 
-程序在 `../../Data/annotations/` 生成 30 份 TXT，校验原始和转换后文件的 SHA-256。重复执行会跳过相同文件，遇到不同内容会停止。也可用 `--archive` 指定 ZIP 所在位置。AGPedTrack-Sim 和 MvMHAT 可跳过此步骤。
+程序在 `../../Data/CVMHT_AAAI20/annotations/` 生成 30 份 TXT，校验原始和转换后文件的 SHA-256。重复执行会跳过相同文件，遇到不同内容会停止。也可用 `--archive` 指定 ZIP 所在位置。AGPedTrack-Sim 和 MvMHAT 可跳过此步骤。
 
 ## 开关 CVSR 和 TCAV
 

@@ -25,16 +25,11 @@ def relocate_split_paths(manifest, root, base):
     dataset_root = Path(os.environ.get('CVMHT_DATA_ROOT', str(repository / "Data/CVMHT_AAAI20")))
     for group in manifest['groups']:
         for stream in group['streams'].values():
-            annotation = Path(stream['annotation'])
             name = PureWindowsPath(str(stream['annotation'])).name
-            local_annotation = dataset_root.parent / 'annotations' / name
-            if not local_annotation.is_file():
-                local_annotation = root / 'data/annotations' / name
-            if local_annotation.is_file():
-                annotation = local_annotation
-                stream['annotation'] = str(annotation)
-            elif not annotation.is_file():
-                raise FileNotFoundError('Uploaded annotation missing: ' + str(local_annotation))
+            annotation = dataset_root / 'annotations' / name
+            if not annotation.is_file():
+                raise FileNotFoundError(f'Missing {annotation}. Run python run.py prepare-cvmht first.')
+            stream['annotation'] = str(annotation)
             directory = Path(stream['image_directory'])
             if os.environ.get('CVMHT_DATA_ROOT') or not directory.is_dir():
                 parts = PureWindowsPath(str(stream['image_directory'])).parts

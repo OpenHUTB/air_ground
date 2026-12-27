@@ -58,7 +58,7 @@ def imported_fc(path, model, protocol):
         signature = full["signature"]
         if (full["epoch"], signature["weights_sha256"]) != (
                 protocol["epochs"], protocol["appearance_sha256"]) or signature["manifest_sha256"] not in (
-                protocol["manifest_sha256"], LEGACY_MANIFESTS.get(protocol["dataset"])):
+                protocol["manifest_sha256"], *LEGACY_MANIFESTS.get(protocol["dataset"], ())):
             raise ValueError("The historical FC does not match the chosen appearance weights or split")
         expected = {f"backbone.vit.{k}": v.detach().cpu() for k, v in model.backbone.vit.state_dict().items()}
         if any(not torch.equal(full["model"][k], value) for k, value in expected.items()):
@@ -118,10 +118,8 @@ def frozen_inputs(args, dataset, source, settings, device):
     model, fingerprint = frozen_model(args, dataset, source, settings, device)
     protocol = settings["fc_protocol"]
     fitting, testing, partitions, audit, manifest = inventory(args, model, dataset)
-    # Only the two verified revisions of the same split are interchangeable.
-    allowed_manifests = {MANIFESTS[dataset][1]}
-    if dataset in LEGACY_MANIFESTS:
-        allowed_manifests.add(LEGACY_MANIFESTS[dataset])
+    # Only verified path revisions of the same split are interchangeable.
+    allowed_manifests = {MANIFESTS[dataset][1], *LEGACY_MANIFESTS.get(dataset, ())}
     if (manifest not in allowed_manifests or protocol["manifest_sha256"] not in allowed_manifests
             or json_hash(partitions["train"]) != protocol["train_partition_sha256"]
             or json_hash(partitions["test"]) != settings["test_partition_sha256"]):

@@ -117,7 +117,7 @@ CVMHT 的图像和真实标注分别发布。图像请参阅 [CVMHT 原作者项
 python -B run.py prepare-cvmht
 ```
 
-命令将 15 组场景的 30 份标注生成到 `Data/annotations/`，同时核对原文件和转换结果的 SHA-256。两个视角的行人 ID 均加 1，帧号和框坐标保持不变。已有相同文件会跳过，出现冲突则停止。训练时只读取框，真实 ID 用于评测。图像使用 `Data/CVMHT_AAAI20/<场景>/frame_sel/` 下的 `top/` 和 `hor/` 目录。
+命令将 15 组场景的 30 份标注生成到 `Data/CVMHT_AAAI20/annotations/`，同时核对原文件和转换结果的 SHA-256。两个视角的行人 ID 均加 1，帧号和框坐标保持不变。已有相同文件会跳过，出现冲突则停止。训练时只读取框，真实 ID 用于评测。图像使用 `Data/CVMHT_AAAI20/<场景>/frame_sel/` 下的 `top/` 和 `hor/` 目录。
 
 ## 权重文件
 

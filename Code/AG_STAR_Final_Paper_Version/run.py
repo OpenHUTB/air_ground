@@ -4,8 +4,8 @@ import argparse
 from copy import copy
 from pathlib import Path
 
-from ag_star.paths import BASELINE_RUN, CVSR_RUN, PROJECT_ROOT, ROOT, STAGED_RUN, runs_root
-from ag_star.protocol import GROUPS
+from ag_star.paths import BASELINE_RUN, CVSR_RUN, PROJECT_ROOT, ROOT, STAGED_RUN, dataset_root, runs_root
+from ag_star.protocol import DATASETS, GROUPS
 from ag_star.training import schedule
 
 
@@ -93,9 +93,9 @@ def main(argv=None):
     if args.command == "prepare-cvmht":
         from ag_star.prepare_cvmht import prepare_annotations
 
-        data = args.project_root.resolve() / "Data"
-        archive = args.archive or data / "CVMHT_AAAI20/GT_txt.zip"
-        prepare_annotations(archive, data / "annotations")
+        dataset = dataset_root(args.project_root, DATASETS["cvmht"])
+        archive = args.archive or dataset / "GT_txt.zip"
+        prepare_annotations(archive, dataset / "annotations")
         return 0
 
     if args.command == "test":

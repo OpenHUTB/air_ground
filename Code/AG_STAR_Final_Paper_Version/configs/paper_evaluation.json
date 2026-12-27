@@ -1,0 +1,23 @@
+{
+  "agpedtrack-sim": {
+    "epoch": 3,
+    "timepoints": 6144,
+    "test_partition": "c3d3fa7f228b592f300b17d3fda8959488a092e693a6f24abdc202d569d5313f",
+    "fc_sha256": "ed1c1a1cb701373cf65be46ec4e58b9f487939dfbc1bae04457cd1a66a45f0bc",
+    "cvsr_sha256": "c25602f89347b2a7202e2eef22a0ebfb2d3d35b7c408037af9376c56c5037e83"
+  },
+  "cvmht": {
+    "epoch": 5,
+    "timepoints": 4416,
+    "test_partition": "a68a598ae3ced1a77144534796dab3a8c0633ce7115f88ba55dbcabce8e998d1",
+    "fc_sha256": "07cb6a7506cad2ace5fb657f67170bc7c849fc6fef582e5a230decf06e4efa99",
+    "cvsr_sha256": "00efddd879a13f84ac68c38d0b4c0b2fd86d4ee34fa7460e9d099660f9372460"
+  },
+  "mvmhat": {
+    "epoch": 3,
+    "timepoints": 8200,
+    "test_partition": "7de5a1e88271d9756e23dbb0eec4954ccc04f5503f17c7ac225ca1467499ef8c",
+    "fc_sha256": "b04e2832f5132f6b2bba24c807b10dcd5393a1d3f956d72c628547e8f386e295",
+    "cvsr_sha256": "06de9fb34698560c6e5268117c0c75f30c6a7a1ed26dfbd3798d4e8480baa958"
+  }
+}

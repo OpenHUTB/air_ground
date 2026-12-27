@@ -1,0 +1,32 @@
+# Keep only the two directory placeholders on GitHub.
+/Data/*
+!/Data/.gitkeep
+/Weights/*
+!/Weights/.gitkeep
+/Experiment_Results/
+/.cache/huggingface/
+
+# Local model files and archives
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
+
+# Local environment and editor files
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+.idea/
+*.log
+
+# CVMHT labels prepared locally on older installations
+/Code/AG_STAR_Final_Paper_Version/vendor/MvMHATpp_Lite/pretraining_CVMHT_AAAI20/data/annotations/

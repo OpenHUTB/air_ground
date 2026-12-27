@@ -1,0 +1,17 @@
+{
+  "epochs": 10,
+  "vit_pretrain_epochs": 3,
+  "vit_pretrain_learning_rate": 0.00001,
+  "backbone_learning_rate": 0.000001,
+  "unfreeze_last_blocks": 2,
+  "head_learning_rate": 0.00001,
+  "minimum_lr_ratio": 0.0,
+  "accumulation_steps": 1,
+  "workers": 2,
+  "amp": true,
+  "gradient_clip": 1.0,
+  "save_every": 2,
+  "seed": 42,
+  "mean": [0.5, 0.5, 0.5],
+  "std": [0.5, 0.5, 0.5]
+}

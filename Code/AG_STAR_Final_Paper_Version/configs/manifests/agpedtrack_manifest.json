@@ -1,0 +1,1198 @@
+{
+  "dataset": "AGPedTrack-Sim",
+  "scope": "all_sequences",
+  "image_name_digits": 4,
+  "sequences": [
+    {
+      "group": "1",
+      "sequence_id": "Town10HD-001_free_walk",
+      "site": "Town10HD-001",
+      "motion": "free_walk",
+      "cameras": [
+        {
+          "directory": "1",
+          "name": "overhead",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "4041e05da6046b124ea0d0ff2d9259460d71407b5f05dd016297302a9b9f7e6e"
+        },
+        {
+          "directory": "2",
+          "name": "side_01",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "3e288115ec88db811b4f716c92b3bbd6037818a8ca02de295c7f7bfab63ca5ea"
+        },
+        {
+          "directory": "3",
+          "name": "side_03",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "f37c7ab3c15b1e93df029c9a291a71b9961d58eebbf7330eeaae6c9abf24b4df"
+        },
+        {
+          "directory": "4",
+          "name": "side_04",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "75269597333fbec78fbc10e19473f98f6525b3f952fcd6000b6b7fa38dd657c1"
+        }
+      ]
+    },
+    {
+      "group": "2",
+      "sequence_id": "Town10HD-001_crossing_overtaking",
+      "site": "Town10HD-001",
+      "motion": "crossing_overtaking",
+      "cameras": [
+        {
+          "directory": "1",
+          "name": "overhead",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "102ba9fe1c4b8d69fdba0ae32529fa51ff8a5bc1ba5cd400101e1a9d6dec1ef8"
+        },
+        {
+          "directory": "2",
+          "name": "side_01",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "cd4a680861d7851f5d01dd32821c6e59bcebd2b01bb7b4d96300ba66b61ffda3"
+        },
+        {
+          "directory": "3",
+          "name": "side_02",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "1d910f64ebc2d73f365300fb1970db813f46682255df663f2c211113585a47d9"
+        },
+        {
+          "directory": "4",
+          "name": "side_03",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "fb0c83732d6a72ac0a6611bd21a608f407ce27d1efd9e69e3674dfa81de96f23"
+        },
+        {
+          "directory": "5",
+          "name": "side_04",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "dac71021111b84d41bb08f85f8ebd26c3d0bb0dcefa8ceac8fdbe5385b5bd882"
+        }
+      ]
+    },
+    {
+      "group": "3",
+      "sequence_id": "Town10HD-001_walking_together_and_split",
+      "site": "Town10HD-001",
+      "motion": "walking_together_and_split",
+      "cameras": [
+        {
+          "directory": "1",
+          "name": "overhead",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "5663712b7bb3ddd151b944c90229b74eefeb4aa454a51611d28b395a7bd8aa32"
+        },
+        {
+          "directory": "2",
+          "name": "side_01",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "0682555c8033884f3f4c0029fc1656ed83fa4e6f7473b091a31311fbaa21fce1"
+        },
+        {
+          "directory": "3",
+          "name": "side_02",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "e3fdfc26f257312438ef548130b2db7283053364ac89da5d0a617f9ede83fc30"
+        },
+        {
+          "directory": "4",
+          "name": "side_03",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "f2ead2b7ccf70b46c5cad05a3b9de6bca6b3d7daa65ad74e2961de86019b3f1c"
+        },
+        {
+          "directory": "5",
+          "name": "side_04",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "50f91a6d308acb0357875e8b470b97921abe31ec8faebaa0fd1074dcb2577dea"
+        }
+      ]
+    },
+    {
+      "group": "4",
+      "sequence_id": "Town02_Opt-001_free_walk",
+      "site": "Town02_Opt-001",
+      "motion": "free_walk",
+      "cameras": [
+        {
+          "directory": "1",
+          "name": "overhead",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "bc313d687f38bf150c30feaa3c8b05a97b59c4c62a9a9f28e1707dc576fc1b18"
+        },
+        {
+          "directory": "2",
+          "name": "side_01",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "f6bf7792d752cea2a44742178f71d0eac869f28c39e1565a189e53b2c430c332"
+        },
+        {
+          "directory": "3",
+          "name": "side_02",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "f9d7144226e978040727b1828fe1225b92a9ce430bfe43b4ae281dc004cb98c1"
+        },
+        {
+          "directory": "4",
+          "name": "side_04",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "69a37f991699261dcac21e466661d9571bec1f7c9610111622593666b9ea71ed"
+        }
+      ]
+    },
+    {
+      "group": "5",
+      "sequence_id": "Town02_Opt-001_crossing_overtaking",
+      "site": "Town02_Opt-001",
+      "motion": "crossing_overtaking",
+      "cameras": [
+        {
+          "directory": "1",
+          "name": "overhead",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "9692cb71b3c2ee7b871069f4a93bf90e9f9b14722841e01780a1e61416c539dc"
+        },
+        {
+          "directory": "2",
+          "name": "side_01",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "20010a7aa4d7d10d280e546232215a533f8a7f7955f1be783ebfb7a6b973fa52"
+        },
+        {
+          "directory": "3",
+          "name": "side_02",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "a94e59418266059f4502b2f8d2cce788ddcdf70ca3f1fb9080dcbc4546bdda4c"
+        },
+        {
+          "directory": "4",
+          "name": "side_03",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "602f2812eeffedd753c203e048d4db2051a05e2219808ba6c31b659e3d11a3a7"
+        },
+        {
+          "directory": "5",
+          "name": "side_04",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "7708ca9f18f2a23609b10a4acedd61d56b3c1cf62946534a2244f9de7107d5c0"
+        }
+      ]
+    },
+    {
+      "group": "6",
+      "sequence_id": "Town02_Opt-001_walking_together_and_split",
+      "site": "Town02_Opt-001",
+      "motion": "walking_together_and_split",
+      "cameras": [
+        {
+          "directory": "1",
+          "name": "overhead",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "303258a096808b789463982e5a0ba52cae163b37358477d82848bad969e5b11b"
+        },
+        {
+          "directory": "2",
+          "name": "side_02",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "6efb078be8f592334d2142e8d023ae181b5dbc2c98b511b6a79335318044c101"
+        },
+        {
+          "directory": "3",
+          "name": "side_03",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "8b7782b15fcba1cef11c7786db8e747e3a8cd137a2923b97f60cf4ce4613edfa"
+        },
+        {
+          "directory": "4",
+          "name": "side_04",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "18624981519c4ec5a8ec9c747147b71760dfc3bc9950b89adbfdb909ebefe7c6"
+        }
+      ]
+    },
+    {
+      "group": "7",
+      "sequence_id": "Town03_Opt-001_free_walk",
+      "site": "Town03_Opt-001",
+      "motion": "free_walk",
+      "cameras": [
+        {
+          "directory": "1",
+          "name": "overhead",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "e00a91dba08605ea8a92deb787172459cfe25360fdb2eb9abca76d30fe000b00"
+        },
+        {
+          "directory": "2",
+          "name": "side_01",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "de4310148ee4cf8924c6379a13e02f1bb7541f117360ada2328ba77774fae716"
+        },
+        {
+          "directory": "3",
+          "name": "side_02",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "e4326e522136a9bf1e757e70c82da5c718f527ca4f80775c34ced10f730510f2"
+        },
+        {
+          "directory": "4",
+          "name": "side_03",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "0b09b231961a4cb5ec58f6c0e70a310a6b15ac8062f5bb1c43573b76bcccbc78"
+        },
+        {
+          "directory": "5",
+          "name": "side_04",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "43eec8aac16515901f6b10e3e47706b82a792a9e4465dfae0135d7fd86b7d16d"
+        }
+      ]
+    },
+    {
+      "group": "8",
+      "sequence_id": "Town03_Opt-001_crossing_overtaking",
+      "site": "Town03_Opt-001",
+      "motion": "crossing_overtaking",
+      "cameras": [
+        {
+          "directory": "1",
+          "name": "overhead",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "38434d2b1ccea16f41f5b1c848e13307615b68cfb70e42c90c9a8a5a866e1734"
+        },
+        {
+          "directory": "2",
+          "name": "side_02",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "d68d0c8aed25b69a35a6dcb1c654f64ea841a87b35eb0145be4244a5b4d19297"
+        },
+        {
+          "directory": "3",
+          "name": "side_03",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "fb29a664db4cdcf378845b378957f708829b66c03361359c83851c71c5b30d42"
+        },
+        {
+          "directory": "4",
+          "name": "side_04",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "0ad828e842e8d70e438ea9518713cd2a14e5c4f57fb5412a7e5a6189ca481668"
+        }
+      ]
+    },
+    {
+      "group": "9",
+      "sequence_id": "Town03_Opt-001_walking_together_and_split",
+      "site": "Town03_Opt-001",
+      "motion": "walking_together_and_split",
+      "cameras": [
+        {
+          "directory": "1",
+          "name": "overhead",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "361ef80b094aa250228a8182f60d9aa10893f2276a9a01f87bd763d5085d460a"
+        },
+        {
+          "directory": "2",
+          "name": "side_01",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "bc21c05397e8a2f2e8a82306fa76dfe52ee15c10c7e1647b8e71cf44848d5bec"
+        },
+        {
+          "directory": "3",
+          "name": "side_02",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "196ef484452391afdc000205d2c52a49bffe486698b32a4c527427b9f51eedbe"
+        },
+        {
+          "directory": "4",
+          "name": "side_03",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "e9bcba377a8b37c936072408a728a53ddeaa3cc4563a58676865590162708b2e"
+        },
+        {
+          "directory": "5",
+          "name": "side_04",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "40deb49e60d935d94f7a51e63728f88b293b5e2f7ecdec4006c900c70892c416"
+        }
+      ]
+    },
+    {
+      "group": "10",
+      "sequence_id": "Town04_Opt-001_free_walk",
+      "site": "Town04_Opt-001",
+      "motion": "free_walk",
+      "cameras": [
+        {
+          "directory": "1",
+          "name": "overhead",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "9aefd759aea447603c222aa89dbb141dcaaa9b0100beadc29159d341059ab880"
+        },
+        {
+          "directory": "2",
+          "name": "side_01",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "79b9b21114a084ab011604d5ed4641b32b6bd5bfa4ca1d3522c3c95629cb4301"
+        },
+        {
+          "directory": "3",
+          "name": "side_02",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "1f230e5eb4ced3804c4c99b009b09f775c4a626cb1fe7f95d04710ead9947562"
+        },
+        {
+          "directory": "4",
+          "name": "side_03",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "d70ee41345fd66cea6db0413537c18344abdf75368358f3140bf90875eb073cd"
+        },
+        {
+          "directory": "5",
+          "name": "side_04",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "bef91bda51454ba2f078443aafc461f93a368a0a37a9202ab705cacb81bc36db"
+        }
+      ]
+    },
+    {
+      "group": "11",
+      "sequence_id": "Town04_Opt-001_crossing_overtaking",
+      "site": "Town04_Opt-001",
+      "motion": "crossing_overtaking",
+      "cameras": [
+        {
+          "directory": "1",
+          "name": "overhead",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "ae408a692a4dc55d3751da00707605cb5adbc05cdd7c063513e9fee4f246ea3d"
+        },
+        {
+          "directory": "2",
+          "name": "side_01",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "1c8a0bc5c07003bc866fb5c7423bc2dcb2070f848e40bd15d760fb4c18c3dead"
+        },
+        {
+          "directory": "3",
+          "name": "side_02",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "ede1e7911735544cc90a627846eb7583619f9f6ec64f7de42433a1663de5afd0"
+        },
+        {
+          "directory": "4",
+          "name": "side_03",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "66d2f0201df7948ff43093e00348f1d11e6329caeb79ed1d6748320a01932b46"
+        },
+        {
+          "directory": "5",
+          "name": "side_04",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "7e8bb04962ba3dda47023e96e07d689ddd0ee7657ba07c36c475cb89ca65ecc8"
+        }
+      ]
+    },
+    {
+      "group": "12",
+      "sequence_id": "Town04_Opt-001_walking_together_and_split",
+      "site": "Town04_Opt-001",
+      "motion": "walking_together_and_split",
+      "cameras": [
+        {
+          "directory": "1",
+          "name": "overhead",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "838cd643493f3f03396fda02110c926c14608de30137116f2ec9268ca1eb47ab"
+        },
+        {
+          "directory": "2",
+          "name": "side_01",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "03fb5c4469237d204e1a0dcee21abfbb3742b1a8928d3b770f17fc9a1b9a9c6d"
+        },
+        {
+          "directory": "3",
+          "name": "side_02",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "fa49d259be81e7207af0488021162dad924e7c37902208d759b8c28ae869229b"
+        },
+        {
+          "directory": "4",
+          "name": "side_04",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "78520dda453e03def09b4c8beab440c33dcba93c871a67b34ebb79e53a4b5081"
+        }
+      ]
+    },
+    {
+      "group": "13",
+      "sequence_id": "Town07_Opt-001_free_walk",
+      "site": "Town07_Opt-001",
+      "motion": "free_walk",
+      "cameras": [
+        {
+          "directory": "1",
+          "name": "overhead",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "4c078c796eff200b3dedc2531d6b6f4fc98905defb6f56260d94f3498ec0b865"
+        },
+        {
+          "directory": "2",
+          "name": "side_01",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "cca3c17c6abfcc5d67bc7a5a9f4f4c1449834f9ac0711e436011d2c7bca3eb6c"
+        },
+        {
+          "directory": "3",
+          "name": "side_02",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "6f3b8d6cd44440fc10e603cd1a3701b248ec60dc66b18f0757832978fc921c1c"
+        },
+        {
+          "directory": "4",
+          "name": "side_03",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "1d9bc8acd216596bf5654d77a832c6bc741a641006c86321ea81aed950c69490"
+        },
+        {
+          "directory": "5",
+          "name": "side_04",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "d78b250e12a1610a4104a8733457b21799beea57b25d1f68644e26fb5f92872f"
+        }
+      ]
+    },
+    {
+      "group": "14",
+      "sequence_id": "Town07_Opt-001_crossing_overtaking",
+      "site": "Town07_Opt-001",
+      "motion": "crossing_overtaking",
+      "cameras": [
+        {
+          "directory": "1",
+          "name": "overhead",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "9ffcc0cb8483fd61cb32811fdb5949cf3f43fb23c6a8f2e809492abe9d7afb0c"
+        },
+        {
+          "directory": "2",
+          "name": "side_02",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "cc24de59bb822373bdf62d71e4583d847249b2b49548a9a208dae4271536658f"
+        },
+        {
+          "directory": "3",
+          "name": "side_03",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "1ff5995dacbae315f42c8a5204d45118669d349ce83ed866c62985a866931446"
+        },
+        {
+          "directory": "4",
+          "name": "side_04",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "be28010940bfd852b41b0a7015dd625debe04b39524b48e5ba59fa433b7ce944"
+        }
+      ]
+    },
+    {
+      "group": "15",
+      "sequence_id": "Town07_Opt-001_walking_together_and_split",
+      "site": "Town07_Opt-001",
+      "motion": "walking_together_and_split",
+      "cameras": [
+        {
+          "directory": "1",
+          "name": "overhead",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "6ad6d3249ad7916a8f2469c9bddb25c338048a75d993b34f884c921ef86c919a"
+        },
+        {
+          "directory": "2",
+          "name": "side_01",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "2bf3a9cd866e841b9030b52a1a03aabe609aad203feec11d8f043f3129630f93"
+        },
+        {
+          "directory": "3",
+          "name": "side_02",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "f9d726e1e62bb71f66cf1a2585ab95a7475c26d14fd8ea81f0629766ee06e9c4"
+        },
+        {
+          "directory": "4",
+          "name": "side_04",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "5173e1ec0889ef557e105216de1fd777bd8103dea1d52ee11f4b765c8921d88f"
+        }
+      ]
+    },
+    {
+      "group": "16",
+      "sequence_id": "Town11-001_free_walk",
+      "site": "Town11-001",
+      "motion": "free_walk",
+      "cameras": [
+        {
+          "directory": "1",
+          "name": "overhead",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "427c4815999c19bc810e34023de7d82ec15711b28173d8a193f14897924712f1"
+        },
+        {
+          "directory": "2",
+          "name": "side_01",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "cf5ec0e430aef6d9e806140b366252466e02cb080e145cc6c7b4502fe5fa6703"
+        },
+        {
+          "directory": "3",
+          "name": "side_02",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "d7d6a43db02ffa810df6afb27b46586d4e0fa8fefe92b3c53bce0dd7da0ab8a3"
+        },
+        {
+          "directory": "4",
+          "name": "side_03",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "2d4fd570af48fa846627cb55a5ba6f0b5f3b69bb5e12fbcd21e530bdcc3de16c"
+        },
+        {
+          "directory": "5",
+          "name": "side_04",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "3bb23564140fc64c7fec6e3952e5e4999dff4b7bda1b0dbc9ba4ea891bd6f853"
+        }
+      ]
+    },
+    {
+      "group": "17",
+      "sequence_id": "Town11-001_crossing_overtaking",
+      "site": "Town11-001",
+      "motion": "crossing_overtaking",
+      "cameras": [
+        {
+          "directory": "1",
+          "name": "overhead",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "9928e3fdc6d3681c6c77d4218e2a823edf785f318e9ea60e20816137c87f5da8"
+        },
+        {
+          "directory": "2",
+          "name": "side_01",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "c942d4d433d997f2cb848df4a05d264ad4391ffd1468e2b15ea98112173e912d"
+        },
+        {
+          "directory": "3",
+          "name": "side_03",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "94d876eb608bcfbf120ef723b055855487aaed8e16136284923b26dabcfae5c5"
+        },
+        {
+          "directory": "4",
+          "name": "side_04",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "bd2593a8ebe93a2f39719ddd0936fd59762eb7e73bc3b4c17b8649d5b0f7be5a"
+        }
+      ]
+    },
+    {
+      "group": "18",
+      "sequence_id": "Town11-001_walking_together_and_split",
+      "site": "Town11-001",
+      "motion": "walking_together_and_split",
+      "cameras": [
+        {
+          "directory": "1",
+          "name": "overhead",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "ec47fc69d32e3ce3516c4f96fafd9f0f59b279b5fe5c9be1f74dfbabb2f5ffbe"
+        },
+        {
+          "directory": "2",
+          "name": "side_01",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "11b89fe577d1b8658ed70e14e18fd9bdc9be1fb65d18a937e3f639f00cca10ba"
+        },
+        {
+          "directory": "3",
+          "name": "side_02",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "b7001401d050c35281fa622e030dc4ac5f55f131bf944f3291b1b1ae13c6d3c0"
+        },
+        {
+          "directory": "4",
+          "name": "side_03",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "45a42ef0fd2b7c184e213b9b1de000b06b23667e350df36b2dcfc26ce725efaf"
+        },
+        {
+          "directory": "5",
+          "name": "side_04",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "a0a50467517e0099b6d8ab485b92e678183e9a8e8b10f14bca7736e95d4f7903"
+        }
+      ]
+    },
+    {
+      "group": "19",
+      "sequence_id": "Town13-001_free_walk",
+      "site": "Town13-001",
+      "motion": "free_walk",
+      "cameras": [
+        {
+          "directory": "1",
+          "name": "overhead",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "ea3185971280ca80b5f633cc80ecf4cf608bc8d55b0546d9b65c0d93bf2a57a3"
+        },
+        {
+          "directory": "2",
+          "name": "side_01",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "396ebfed22e39f12f0ffe08526473c6184984283fb55723345bee401e6cbf0e9"
+        },
+        {
+          "directory": "3",
+          "name": "side_02",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "4697e3e45d7f9b856d1bb1aba1529900438be179524b028ee3d0a82d1176eb9f"
+        },
+        {
+          "directory": "4",
+          "name": "side_03",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "0011d0f9b44e9a4bf6536959e422ef30d50bdc46bed8106fd9949ab167e3942c"
+        },
+        {
+          "directory": "5",
+          "name": "side_04",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "8a8583df4fa1d8e6b1f84b1870a74e92cf7616eacbc326447b944636be57a130"
+        }
+      ]
+    },
+    {
+      "group": "20",
+      "sequence_id": "Town13-001_crossing_overtaking",
+      "site": "Town13-001",
+      "motion": "crossing_overtaking",
+      "cameras": [
+        {
+          "directory": "1",
+          "name": "overhead",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "ed81fbf3c0b05767c739c76ca265e265bd599494afc5842a0b8a9444a7354f73"
+        },
+        {
+          "directory": "2",
+          "name": "side_01",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "8529973310d646b1d430c8d635f66a11247d837e92aea4e21240ed8f64b9a251"
+        },
+        {
+          "directory": "3",
+          "name": "side_02",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "9ffdc4f7b1b63a2db21f7638c96f8143ee8d9519b108bc10eb2bf04ce0bc1203"
+        },
+        {
+          "directory": "4",
+          "name": "side_03",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "ccb6212fe3aa414ec7d4515972249866ecb8f82158ab99f51cdec71ea93a4e33"
+        },
+        {
+          "directory": "5",
+          "name": "side_04",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "8cac62345620dc85888c98cec31c5105f52f781c503188fdc3e87f2b584e3a49"
+        }
+      ]
+    },
+    {
+      "group": "21",
+      "sequence_id": "Town13-001_walking_together_and_split",
+      "site": "Town13-001",
+      "motion": "walking_together_and_split",
+      "cameras": [
+        {
+          "directory": "1",
+          "name": "overhead",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "463372b6f1c13e4dfd864edd1f930067a8c32247cda4cd6fbe0b6b145080253b"
+        },
+        {
+          "directory": "2",
+          "name": "side_01",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "883fe4b290fe870264a1b73bd07931743d6c5aeb2f1c3bf2471ee245812d7527"
+        },
+        {
+          "directory": "3",
+          "name": "side_02",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "6cdc54a72239bace3be8268a05edfbb652267b0b7091cf5e27a4dd2c91cb3d11"
+        },
+        {
+          "directory": "4",
+          "name": "side_03",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "5f3112f827b25ff45fb30e593e6fb86f47e162aaf368cd066149d60e5d6502df"
+        },
+        {
+          "directory": "5",
+          "name": "side_04",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "2cfbfc4bd35c508e7827b14af983542cde3e28421ad791739f781a099da6f456"
+        }
+      ]
+    },
+    {
+      "group": "22",
+      "sequence_id": "Town15-001_free_walk",
+      "site": "Town15-001",
+      "motion": "free_walk",
+      "cameras": [
+        {
+          "directory": "1",
+          "name": "overhead",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "0c70c12829473279498efdb74eda3222af5942d0da04ff41fa2632496c2a2a55"
+        },
+        {
+          "directory": "2",
+          "name": "side_01",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "41d0cfbed9fbe2262f13e2a0202cd3639c131571b72869942ae35726a51aa375"
+        },
+        {
+          "directory": "3",
+          "name": "side_02",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "e3e1d2339385b811b64405654e3dc884adb1a42804cfda13cd7c2dd0c670fdd2"
+        },
+        {
+          "directory": "4",
+          "name": "side_03",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "4366926c9c0fe7d4f833451988c2916f9838697353affc93b064faf656a66f85"
+        },
+        {
+          "directory": "5",
+          "name": "side_04",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "5b537359027394de25fcb9cbd83e64a9cfdcc0a521ea908c0002344c9b49bfe9"
+        }
+      ]
+    },
+    {
+      "group": "23",
+      "sequence_id": "Town15-001_crossing_overtaking",
+      "site": "Town15-001",
+      "motion": "crossing_overtaking",
+      "cameras": [
+        {
+          "directory": "1",
+          "name": "overhead",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "23bf5c281631eb01558d3b8040620fdfab2ec61644244bd1be1d2ad261f39b8b"
+        },
+        {
+          "directory": "2",
+          "name": "side_01",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "2fe8d10cc5d2a4055e8dd68dcab8a8de4cda94643c6cf187e483e423d373802d"
+        },
+        {
+          "directory": "3",
+          "name": "side_02",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "bb7318ebdbe892ab7a0facf1ada3eb17cef71b97b254be3cccd192c95df7b3fd"
+        },
+        {
+          "directory": "4",
+          "name": "side_04",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "cd0dbb6eee9a8b81f11c928523cdeb10ece36838380141de67d98252222ab0a2"
+        }
+      ]
+    },
+    {
+      "group": "24",
+      "sequence_id": "Town15-001_walking_together_and_split",
+      "site": "Town15-001",
+      "motion": "walking_together_and_split",
+      "cameras": [
+        {
+          "directory": "1",
+          "name": "overhead",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "f2128a125c52ea83c8db08b683179ad7187b48de7f82141b42598216538521d1"
+        },
+        {
+          "directory": "2",
+          "name": "side_01",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "bd1372186b24b660d2a5d24dddfa6053a95d90f0807b87237773fb8bec196391"
+        },
+        {
+          "directory": "3",
+          "name": "side_02",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "e1e39015ce7a7980a963cfbc1c37bf499ac2c6cc9623b2fb5c5bfc6334009168"
+        },
+        {
+          "directory": "4",
+          "name": "side_03",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "ed9379b516fd6fffd53b6ee317cbc55cba9c798ff4c7cab08f95de231ba29615"
+        },
+        {
+          "directory": "5",
+          "name": "side_04",
+          "image_directory": "images",
+          "image_extension": ".jpg",
+          "frames": 800,
+          "fps": 10,
+          "annotation_sha256": "848669b2c5c245ffcf19db2f6991e79a317b99307649b752ce18e375fc1f0f52"
+        }
+      ]
+    }
+  ]
+}

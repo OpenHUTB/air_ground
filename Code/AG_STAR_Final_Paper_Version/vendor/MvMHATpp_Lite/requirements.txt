@@ -1,0 +1,13 @@
+# Server extras ONLY: use Python 3.10 and an already working MetaX/MACA
+# PyTorch + matching torchvision environment supplied/approved by the school.
+# This file does not install or choose the accelerator framework.
+# Do NOT substitute the NVIDIA torch==1.13.1 wheel from requirements.txt.
+timm==0.9.16
+numpy==1.26.4
+scipy==1.11.4
+scikit-learn==1.3.2
+opencv-python-headless==4.8.1.78
+PyYAML==6.0.3
+tqdm==4.66.1
+matplotlib==3.8.2
+Pillow>=9.5,<11

@@ -1,0 +1,863 @@
+{
+  "dataset": "CVMHT_AAAI20",
+  "official_split": false,
+  "seed": 42,
+  "train": [
+    "V0-S_canteen_0-G_1",
+    "V0-S_canteen_0-G_3",
+    "V0-S_canteen_2-G_1",
+    "V0-S_canteen_2-G_3",
+    "V1-S_55-G_1",
+    "V1-S_library-G_1",
+    "V1-S_library-G_2",
+    "V1-S_square-G_1",
+    "V1-S_square-G_2",
+    "V2-S_playground_1-G_2"
+  ],
+  "test": [
+    "V0-S_canteen_1-G_3",
+    "V1-S_55-G_2",
+    "V1-S_library-G_3",
+    "V1-S_square-G_3",
+    "V2-S_playground_2-G_3"
+  ],
+  "validation": [],
+  "held_out_by_scene": {
+    "canteen": "V0-S_canteen_1-G_3",
+    "55": "V1-S_55-G_2",
+    "library": "V1-S_library-G_3",
+    "square": "V1-S_square-G_3",
+    "playground": "V2-S_playground_2-G_3"
+  },
+  "groups": [
+    {
+      "name": "V0-S_canteen_0-G_1",
+      "frames": 600,
+      "streams": {
+        "top": {
+          "image_directory": "Data/CVMHT_AAAI20/V0-S_canteen_0-G_1/V0-S_canteen_0-G_1/frame_sel/top",
+          "frames": 600,
+          "first": "Data/CVMHT_AAAI20/V0-S_canteen_0-G_1/V0-S_canteen_0-G_1/frame_sel/top/0001.jpg",
+          "last": "Data/CVMHT_AAAI20/V0-S_canteen_0-G_1/V0-S_canteen_0-G_1/frame_sel/top/0600.jpg",
+          "annotation": "Data/annotations/V0-S_canteen_0-G_1_top.txt",
+          "annotation_sha256": "b6ca0bca5a8f66b0007c77828d7b4031082fb788a1fb0961dd15f8b3efe5e50f",
+          "original_annotation_sha256": "6132995e7989aad90377445fb94b03cc10df03d489bef9f8780c8b3156df301a",
+          "image_shape": [
+            1512,
+            2688,
+            3
+          ],
+          "camera_role": "air_top"
+        },
+        "hor": {
+          "image_directory": "Data/CVMHT_AAAI20/V0-S_canteen_0-G_1/V0-S_canteen_0-G_1/frame_sel/hor",
+          "frames": 600,
+          "first": "Data/CVMHT_AAAI20/V0-S_canteen_0-G_1/V0-S_canteen_0-G_1/frame_sel/hor/0001.jpg",
+          "last": "Data/CVMHT_AAAI20/V0-S_canteen_0-G_1/V0-S_canteen_0-G_1/frame_sel/hor/0600.jpg",
+          "annotation": "Data/annotations/V0-S_canteen_0-G_1_hor.txt",
+          "annotation_sha256": "62efb9390d2b6c030c1143c04e6d033df3bd3514f0b3ad57941c6b4717fed4fb",
+          "original_annotation_sha256": "bdffbf4f993bab3b3eab30ad6d0acc73d4cde6097b9eea635d1209b89b8e7b86",
+          "image_shape": [
+            1512,
+            2688,
+            3
+          ],
+          "camera_role": "ground_head_worn_horizontal"
+        }
+      },
+      "raw_frame_ranges": {
+        "hor_start": 2,
+        "hor_end": 601,
+        "top_start": 2
+      },
+      "local_time_mapping": "local frame f corresponds to raw hor_start+f-1 and top_start+f-1; GT_txt already uses local frames 1..N",
+      "shared_shifted_ids": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "split": "train",
+      "scene": "canteen"
+    },
+    {
+      "name": "V0-S_canteen_0-G_3",
+      "frames": 600,
+      "streams": {
+        "top": {
+          "image_directory": "Data/CVMHT_AAAI20/V0-S_canteen_0-G_3/frame_sel/top",
+          "frames": 600,
+          "first": "Data/CVMHT_AAAI20/V0-S_canteen_0-G_3/frame_sel/top/0001.jpg",
+          "last": "Data/CVMHT_AAAI20/V0-S_canteen_0-G_3/frame_sel/top/0600.jpg",
+          "annotation": "Data/annotations/V0-S_canteen_0-G_3_top.txt",
+          "annotation_sha256": "e7800101387a3bf76dcd971c97b98e96aae75109662760177b8e6bcca4d5650b",
+          "original_annotation_sha256": "6d12037dc0ac0f22c9a73af4ce1a283e0248d149278d9b53868cc46b1b5e5140",
+          "image_shape": [
+            1512,
+            2688,
+            3
+          ],
+          "camera_role": "air_top"
+        },
+        "hor": {
+          "image_directory": "Data/CVMHT_AAAI20/V0-S_canteen_0-G_3/frame_sel/hor",
+          "frames": 600,
+          "first": "Data/CVMHT_AAAI20/V0-S_canteen_0-G_3/frame_sel/hor/0001.jpg",
+          "last": "Data/CVMHT_AAAI20/V0-S_canteen_0-G_3/frame_sel/hor/0600.jpg",
+          "annotation": "Data/annotations/V0-S_canteen_0-G_3_hor.txt",
+          "annotation_sha256": "a9e425f2fae7753c5e780f53c46c3146ee799ca74d596d01f113c26f59a39b37",
+          "original_annotation_sha256": "0b592543aa491345214c2518dea32cb26a1e95f52ad8990083358ea693a9ab31",
+          "image_shape": [
+            1512,
+            2688,
+            3
+          ],
+          "camera_role": "ground_head_worn_horizontal"
+        }
+      },
+      "raw_frame_ranges": {
+        "hor_start": 2,
+        "hor_end": 601,
+        "top_start": 2
+      },
+      "local_time_mapping": "local frame f corresponds to raw hor_start+f-1 and top_start+f-1; GT_txt already uses local frames 1..N",
+      "shared_shifted_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "split": "train",
+      "scene": "canteen"
+    },
+    {
+      "name": "V0-S_canteen_1-G_3",
+      "frames": 600,
+      "streams": {
+        "top": {
+          "image_directory": "Data/CVMHT_AAAI20/V0-S_canteen_1-G_3/frame_sel/top",
+          "frames": 600,
+          "first": "Data/CVMHT_AAAI20/V0-S_canteen_1-G_3/frame_sel/top/0001.jpg",
+          "last": "Data/CVMHT_AAAI20/V0-S_canteen_1-G_3/frame_sel/top/0600.jpg",
+          "annotation": "Data/annotations/V0-S_canteen_1-G_3_top.txt",
+          "annotation_sha256": "3ec97031961042171ea14cee3091c6dad6120c74cdf0552188a3ad723002ea6d",
+          "original_annotation_sha256": "1d7f7863d309aac6f8d7db128d770cc461e7d82b1d0baeebee9f2e713b2939ab",
+          "image_shape": [
+            1512,
+            2688,
+            3
+          ],
+          "camera_role": "air_top"
+        },
+        "hor": {
+          "image_directory": "Data/CVMHT_AAAI20/V0-S_canteen_1-G_3/frame_sel/hor",
+          "frames": 600,
+          "first": "Data/CVMHT_AAAI20/V0-S_canteen_1-G_3/frame_sel/hor/0001.jpg",
+          "last": "Data/CVMHT_AAAI20/V0-S_canteen_1-G_3/frame_sel/hor/0600.jpg",
+          "annotation": "Data/annotations/V0-S_canteen_1-G_3_hor.txt",
+          "annotation_sha256": "50e39ab36b0921e7fa56a7b42d04c83acc4c71a6cc25d89ce63f575234a4f5d7",
+          "original_annotation_sha256": "8ae9a1a8391d9cde31d115551c886b54b84b77786c83b8606505b9f545f53db7",
+          "image_shape": [
+            1512,
+            2688,
+            3
+          ],
+          "camera_role": "ground_head_worn_horizontal"
+        }
+      },
+      "raw_frame_ranges": {
+        "hor_start": 2,
+        "hor_end": 601,
+        "top_start": 2
+      },
+      "local_time_mapping": "local frame f corresponds to raw hor_start+f-1 and top_start+f-1; GT_txt already uses local frames 1..N",
+      "shared_shifted_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "split": "test",
+      "scene": "canteen"
+    },
+    {
+      "name": "V0-S_canteen_2-G_1",
+      "frames": 600,
+      "streams": {
+        "top": {
+          "image_directory": "Data/CVMHT_AAAI20/V0-S_canteen_2-G_1/frame_sel/top",
+          "frames": 600,
+          "first": "Data/CVMHT_AAAI20/V0-S_canteen_2-G_1/frame_sel/top/0001.jpg",
+          "last": "Data/CVMHT_AAAI20/V0-S_canteen_2-G_1/frame_sel/top/0600.jpg",
+          "annotation": "Data/annotations/V0-S_canteen_2-G_1_top.txt",
+          "annotation_sha256": "ec05e0ae8935acdc84282e88a75dc5a65f9ffab32dd81fcca90076380d701ff7",
+          "original_annotation_sha256": "b61f0f4037c7f3775280f632cc25019d6883ac6112c6877bb3da1712f6ce67b5",
+          "image_shape": [
+            1512,
+            2688,
+            3
+          ],
+          "camera_role": "air_top"
+        },
+        "hor": {
+          "image_directory": "Data/CVMHT_AAAI20/V0-S_canteen_2-G_1/frame_sel/hor",
+          "frames": 600,
+          "first": "Data/CVMHT_AAAI20/V0-S_canteen_2-G_1/frame_sel/hor/0001.jpg",
+          "last": "Data/CVMHT_AAAI20/V0-S_canteen_2-G_1/frame_sel/hor/0600.jpg",
+          "annotation": "Data/annotations/V0-S_canteen_2-G_1_hor.txt",
+          "annotation_sha256": "5af5de16749c3daf50bca5bf02b47d7693466ddc5e34606d4102a643a80fcc4b",
+          "original_annotation_sha256": "505a1058b476d744a846a12bf1ace2d714d20918bb65b4377f665f77a92e3954",
+          "image_shape": [
+            1512,
+            2688,
+            3
+          ],
+          "camera_role": "ground_head_worn_horizontal"
+        }
+      },
+      "raw_frame_ranges": {
+        "hor_start": 2,
+        "hor_end": 601,
+        "top_start": 2
+      },
+      "local_time_mapping": "local frame f corresponds to raw hor_start+f-1 and top_start+f-1; GT_txt already uses local frames 1..N",
+      "shared_shifted_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "split": "train",
+      "scene": "canteen"
+    },
+    {
+      "name": "V0-S_canteen_2-G_3",
+      "frames": 600,
+      "streams": {
+        "top": {
+          "image_directory": "Data/CVMHT_AAAI20/V0-S_canteen_2-G_3/frame_sel/top",
+          "frames": 600,
+          "first": "Data/CVMHT_AAAI20/V0-S_canteen_2-G_3/frame_sel/top/0001.jpg",
+          "last": "Data/CVMHT_AAAI20/V0-S_canteen_2-G_3/frame_sel/top/0600.jpg",
+          "annotation": "Data/annotations/V0-S_canteen_2-G_3_top.txt",
+          "annotation_sha256": "05afc69b471a7cfd068705d325a96aef739dff0aa2802d586c2791ad7be3594c",
+          "original_annotation_sha256": "0bff8accc7b90a2080cede5c82dad74ba3d77983190cb6e17422a88e50806aae",
+          "image_shape": [
+            1512,
+            2688,
+            3
+          ],
+          "camera_role": "air_top"
+        },
+        "hor": {
+          "image_directory": "Data/CVMHT_AAAI20/V0-S_canteen_2-G_3/frame_sel/hor",
+          "frames": 600,
+          "first": "Data/CVMHT_AAAI20/V0-S_canteen_2-G_3/frame_sel/hor/0001.jpg",
+          "last": "Data/CVMHT_AAAI20/V0-S_canteen_2-G_3/frame_sel/hor/0600.jpg",
+          "annotation": "Data/annotations/V0-S_canteen_2-G_3_hor.txt",
+          "annotation_sha256": "a1491c24ce1843342780027ba8ecfca8cb4caa8ab89ccebdd0a321f708dbdb3e",
+          "original_annotation_sha256": "b3051c1fd4765f27376515c9bbdd0dbe73091692b00740402a47ff73232bd1c6",
+          "image_shape": [
+            1512,
+            2688,
+            3
+          ],
+          "camera_role": "ground_head_worn_horizontal"
+        }
+      },
+      "raw_frame_ranges": {
+        "hor_start": 2,
+        "hor_end": 601,
+        "top_start": 2
+      },
+      "local_time_mapping": "local frame f corresponds to raw hor_start+f-1 and top_start+f-1; GT_txt already uses local frames 1..N",
+      "shared_shifted_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "split": "train",
+      "scene": "canteen"
+    },
+    {
+      "name": "V1-S_55-G_1",
+      "frames": 1200,
+      "streams": {
+        "top": {
+          "image_directory": "Data/CVMHT_AAAI20/V1-S_55-G_1/frame_sel/top",
+          "frames": 1200,
+          "first": "Data/CVMHT_AAAI20/V1-S_55-G_1/frame_sel/top/0001.jpg",
+          "last": "Data/CVMHT_AAAI20/V1-S_55-G_1/frame_sel/top/1200.jpg",
+          "annotation": "Data/annotations/V1-S_55-G_1_top.txt",
+          "annotation_sha256": "81c00bd97f0e0be42f85265949f56ed464f77818d861e442aee0faedaed1581d",
+          "original_annotation_sha256": "bc6a28d3dc67bf5d749ff0123a1fc3c8e738c1f713be2403ddf5cc1e46acd983",
+          "image_shape": [
+            1512,
+            2688,
+            3
+          ],
+          "camera_role": "air_top"
+        },
+        "hor": {
+          "image_directory": "Data/CVMHT_AAAI20/V1-S_55-G_1/frame_sel/hor",
+          "frames": 1200,
+          "first": "Data/CVMHT_AAAI20/V1-S_55-G_1/frame_sel/hor/0001.jpg",
+          "last": "Data/CVMHT_AAAI20/V1-S_55-G_1/frame_sel/hor/1200.jpg",
+          "annotation": "Data/annotations/V1-S_55-G_1_hor.txt",
+          "annotation_sha256": "7e139fbd7b38360f41f1cae02cf3fa03cee2e2c0f8637bc7e1c2cbc285523734",
+          "original_annotation_sha256": "e9bdc2b27f79655d2ab8478ca48a767ba83c02a80d59c5adfac33afd6665c4ac",
+          "image_shape": [
+            1512,
+            2688,
+            3
+          ],
+          "camera_role": "ground_head_worn_horizontal"
+        }
+      },
+      "raw_frame_ranges": {
+        "hor_start": 601,
+        "hor_end": 1800,
+        "top_start": 601
+      },
+      "local_time_mapping": "local frame f corresponds to raw hor_start+f-1 and top_start+f-1; GT_txt already uses local frames 1..N",
+      "shared_shifted_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "split": "train",
+      "scene": "55"
+    },
+    {
+      "name": "V1-S_55-G_2",
+      "frames": 900,
+      "streams": {
+        "top": {
+          "image_directory": "Data/CVMHT_AAAI20/V1-S_55-G_2/frame_sel/top",
+          "frames": 900,
+          "first": "Data/CVMHT_AAAI20/V1-S_55-G_2/frame_sel/top/0001.jpg",
+          "last": "Data/CVMHT_AAAI20/V1-S_55-G_2/frame_sel/top/0900.jpg",
+          "annotation": "Data/annotations/V1-S_55-G_2_top.txt",
+          "annotation_sha256": "fba7f4591d3044f42f02dcd3f4dd0607d78881964ac9dd29d64e75e624627935",
+          "original_annotation_sha256": "9d8db5f7f0ec474b19eeaeb319d64465e52b139567c3189c7a820d68b098b538",
+          "image_shape": [
+            1512,
+            2688,
+            3
+          ],
+          "camera_role": "air_top"
+        },
+        "hor": {
+          "image_directory": "Data/CVMHT_AAAI20/V1-S_55-G_2/frame_sel/hor",
+          "frames": 900,
+          "first": "Data/CVMHT_AAAI20/V1-S_55-G_2/frame_sel/hor/0001.jpg",
+          "last": "Data/CVMHT_AAAI20/V1-S_55-G_2/frame_sel/hor/0900.jpg",
+          "annotation": "Data/annotations/V1-S_55-G_2_hor.txt",
+          "annotation_sha256": "d03e0d7a34d5977f868316f050459144f6e6d2f7357718d5b32561656db9d00c",
+          "original_annotation_sha256": "8f839cb2e7580f373e71f34ef8b27b23c774dc5f46e26df623f3a1472c874dc3",
+          "image_shape": [
+            1512,
+            2688,
+            3
+          ],
+          "camera_role": "ground_head_worn_horizontal"
+        }
+      },
+      "raw_frame_ranges": {
+        "hor_start": 601,
+        "hor_end": 1500,
+        "top_start": 601
+      },
+      "local_time_mapping": "local frame f corresponds to raw hor_start+f-1 and top_start+f-1; GT_txt already uses local frames 1..N",
+      "shared_shifted_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "split": "test",
+      "scene": "55"
+    },
+    {
+      "name": "V1-S_library-G_1",
+      "frames": 1200,
+      "streams": {
+        "top": {
+          "image_directory": "Data/CVMHT_AAAI20/V1-S_library-G_1/frame_sel/top",
+          "frames": 1200,
+          "first": "Data/CVMHT_AAAI20/V1-S_library-G_1/frame_sel/top/0001.jpg",
+          "last": "Data/CVMHT_AAAI20/V1-S_library-G_1/frame_sel/top/1200.jpg",
+          "annotation": "Data/annotations/V1-S_library-G_1_top.txt",
+          "annotation_sha256": "9ff44188e8b50fcac3e4200968f7e5ca3cdc9906f9d4f3433196d9ed7dea81a6",
+          "original_annotation_sha256": "fa858e0f5607d22a4d128a2f3c0dfbf61460681c7082e71d4027d1e3cb48f777",
+          "image_shape": [
+            1512,
+            2688,
+            3
+          ],
+          "camera_role": "air_top"
+        },
+        "hor": {
+          "image_directory": "Data/CVMHT_AAAI20/V1-S_library-G_1/frame_sel/hor",
+          "frames": 1200,
+          "first": "Data/CVMHT_AAAI20/V1-S_library-G_1/frame_sel/hor/0001.jpg",
+          "last": "Data/CVMHT_AAAI20/V1-S_library-G_1/frame_sel/hor/1200.jpg",
+          "annotation": "Data/annotations/V1-S_library-G_1_hor.txt",
+          "annotation_sha256": "82642926fd68f94fdf925e18e93c30a1dc1a1113e637a1e5e5de28a3b7efcc26",
+          "original_annotation_sha256": "3534c9170a6858ec58e5ca01cf496d615f0181f42fe9af231b01ee8fa06b60bb",
+          "image_shape": [
+            1512,
+            2688,
+            3
+          ],
+          "camera_role": "ground_head_worn_horizontal"
+        }
+      },
+      "raw_frame_ranges": {
+        "hor_start": 1,
+        "hor_end": 1200,
+        "top_start": 1
+      },
+      "local_time_mapping": "local frame f corresponds to raw hor_start+f-1 and top_start+f-1; GT_txt already uses local frames 1..N",
+      "shared_shifted_ids": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "split": "train",
+      "scene": "library"
+    },
+    {
+      "name": "V1-S_library-G_2",
+      "frames": 900,
+      "streams": {
+        "top": {
+          "image_directory": "Data/CVMHT_AAAI20/V1-S_library-G_2/frame_sel/top",
+          "frames": 900,
+          "first": "Data/CVMHT_AAAI20/V1-S_library-G_2/frame_sel/top/0001.jpg",
+          "last": "Data/CVMHT_AAAI20/V1-S_library-G_2/frame_sel/top/0900.jpg",
+          "annotation": "Data/annotations/V1-S_library-G_2_top.txt",
+          "annotation_sha256": "0023cd4418577052d7c96acc232cc207039071637d7f1f3ce084bfd20835377a",
+          "original_annotation_sha256": "9b3a51da7201e8e44be8a1d16786af028169c0fdc6dedf94b47d31d655e2d5b9",
+          "image_shape": [
+            1512,
+            2688,
+            3
+          ],
+          "camera_role": "air_top"
+        },
+        "hor": {
+          "image_directory": "Data/CVMHT_AAAI20/V1-S_library-G_2/frame_sel/hor",
+          "frames": 900,
+          "first": "Data/CVMHT_AAAI20/V1-S_library-G_2/frame_sel/hor/0001.jpg",
+          "last": "Data/CVMHT_AAAI20/V1-S_library-G_2/frame_sel/hor/0900.jpg",
+          "annotation": "Data/annotations/V1-S_library-G_2_hor.txt",
+          "annotation_sha256": "8eead813fd49f8b532cb9f625029cf573d201b958f2dd23bc96caf0ffe79bfd6",
+          "original_annotation_sha256": "b6ecdac6495ecfa0e362b8b0dd1b285c7f5a979cff7999525eedb5d03f940cea",
+          "image_shape": [
+            1512,
+            2688,
+            3
+          ],
+          "camera_role": "ground_head_worn_horizontal"
+        }
+      },
+      "raw_frame_ranges": {
+        "hor_start": 1,
+        "hor_end": 900,
+        "top_start": 1
+      },
+      "local_time_mapping": "local frame f corresponds to raw hor_start+f-1 and top_start+f-1; GT_txt already uses local frames 1..N",
+      "shared_shifted_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "split": "train",
+      "scene": "library"
+    },
+    {
+      "name": "V1-S_library-G_3",
+      "frames": 600,
+      "streams": {
+        "top": {
+          "image_directory": "Data/CVMHT_AAAI20/V1-S_library-G_3/frame_sel/top",
+          "frames": 600,
+          "first": "Data/CVMHT_AAAI20/V1-S_library-G_3/frame_sel/top/0001.jpg",
+          "last": "Data/CVMHT_AAAI20/V1-S_library-G_3/frame_sel/top/0600.jpg",
+          "annotation": "Data/annotations/V1-S_library-G_3_top.txt",
+          "annotation_sha256": "92e49c58d4bc6104f03abfe6dccce95cbb8de4b8c595eebff234a7b749a97adf",
+          "original_annotation_sha256": "f5915046f82a18ae3adc53b7b5451ff3714010724a1b4c3a3cb4fd72c291e67d",
+          "image_shape": [
+            1512,
+            2688,
+            3
+          ],
+          "camera_role": "air_top"
+        },
+        "hor": {
+          "image_directory": "Data/CVMHT_AAAI20/V1-S_library-G_3/frame_sel/hor",
+          "frames": 600,
+          "first": "Data/CVMHT_AAAI20/V1-S_library-G_3/frame_sel/hor/0001.jpg",
+          "last": "Data/CVMHT_AAAI20/V1-S_library-G_3/frame_sel/hor/0600.jpg",
+          "annotation": "Data/annotations/V1-S_library-G_3_hor.txt",
+          "annotation_sha256": "e84744bf578d1e0ab9fd3a27f2f2a02592111c1e4c0a119ddb1d03124dabded0",
+          "original_annotation_sha256": "4b4db70382970a52117590145e2c735af6d086d1e18e87553eda9318af9112d5",
+          "image_shape": [
+            1512,
+            2688,
+            3
+          ],
+          "camera_role": "ground_head_worn_horizontal"
+        }
+      },
+      "raw_frame_ranges": {
+        "hor_start": 1,
+        "hor_end": 600,
+        "top_start": 1
+      },
+      "local_time_mapping": "local frame f corresponds to raw hor_start+f-1 and top_start+f-1; GT_txt already uses local frames 1..N",
+      "shared_shifted_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "split": "test",
+      "scene": "library"
+    },
+    {
+      "name": "V1-S_square-G_1",
+      "frames": 1200,
+      "streams": {
+        "top": {
+          "image_directory": "Data/CVMHT_AAAI20/V1-S_square-G_1/frame_sel/top",
+          "frames": 1200,
+          "first": "Data/CVMHT_AAAI20/V1-S_square-G_1/frame_sel/top/0001.jpg",
+          "last": "Data/CVMHT_AAAI20/V1-S_square-G_1/frame_sel/top/1200.jpg",
+          "annotation": "Data/annotations/V1-S_square-G_1_top.txt",
+          "annotation_sha256": "fd885c51ea697adf16f7ca3f900580c7026e1bf70b0877cd2383fa9ece31b0e4",
+          "original_annotation_sha256": "25e80b38336fcb8356d144c0326e6e33c5d3e97fa80a61a8a8cf94a8086e1507",
+          "image_shape": [
+            1512,
+            2688,
+            3
+          ],
+          "camera_role": "air_top"
+        },
+        "hor": {
+          "image_directory": "Data/CVMHT_AAAI20/V1-S_square-G_1/frame_sel/hor",
+          "frames": 1200,
+          "first": "Data/CVMHT_AAAI20/V1-S_square-G_1/frame_sel/hor/0001.jpg",
+          "last": "Data/CVMHT_AAAI20/V1-S_square-G_1/frame_sel/hor/1200.jpg",
+          "annotation": "Data/annotations/V1-S_square-G_1_hor.txt",
+          "annotation_sha256": "92392747e69fd5708e72dcc3ff808ccd9eb53909de624b3070a7ff989a88a2b0",
+          "original_annotation_sha256": "c486f76a2157937f7bff63ce0b0cfa492b57ff2b87aaadcd4b86f207eab6f057",
+          "image_shape": [
+            1512,
+            2688,
+            3
+          ],
+          "camera_role": "ground_head_worn_horizontal"
+        }
+      },
+      "raw_frame_ranges": {
+        "hor_start": 1,
+        "hor_end": 1200,
+        "top_start": 1
+      },
+      "local_time_mapping": "local frame f corresponds to raw hor_start+f-1 and top_start+f-1; GT_txt already uses local frames 1..N",
+      "shared_shifted_ids": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "split": "train",
+      "scene": "square"
+    },
+    {
+      "name": "V1-S_square-G_2",
+      "frames": 900,
+      "streams": {
+        "top": {
+          "image_directory": "Data/CVMHT_AAAI20/V1-S_square-G_2/frame_sel/top",
+          "frames": 900,
+          "first": "Data/CVMHT_AAAI20/V1-S_square-G_2/frame_sel/top/0001.jpg",
+          "last": "Data/CVMHT_AAAI20/V1-S_square-G_2/frame_sel/top/0900.jpg",
+          "annotation": "Data/annotations/V1-S_square-G_2_top.txt",
+          "annotation_sha256": "ee275436ea713cad76d2e81f07de580ee56eba6c78614011e080d89732625845",
+          "original_annotation_sha256": "47f1a3e503e2655f3bcd1e2039135f8bcec158a0c7d528d104ba41ab79091f19",
+          "image_shape": [
+            1512,
+            2688,
+            3
+          ],
+          "camera_role": "air_top"
+        },
+        "hor": {
+          "image_directory": "Data/CVMHT_AAAI20/V1-S_square-G_2/frame_sel/hor",
+          "frames": 900,
+          "first": "Data/CVMHT_AAAI20/V1-S_square-G_2/frame_sel/hor/0001.jpg",
+          "last": "Data/CVMHT_AAAI20/V1-S_square-G_2/frame_sel/hor/0900.jpg",
+          "annotation": "Data/annotations/V1-S_square-G_2_hor.txt",
+          "annotation_sha256": "ed9668fa364d0486538029c3b7674199159d983e58f19815e15053aac152d304",
+          "original_annotation_sha256": "9df74f7542e78123d9d1b4d8fd0bcc2cd757a6462e0d0bda7ac4170a6b37e5ff",
+          "image_shape": [
+            1512,
+            2688,
+            3
+          ],
+          "camera_role": "ground_head_worn_horizontal"
+        }
+      },
+      "raw_frame_ranges": {
+        "hor_start": 1,
+        "hor_end": 900,
+        "top_start": 1
+      },
+      "local_time_mapping": "local frame f corresponds to raw hor_start+f-1 and top_start+f-1; GT_txt already uses local frames 1..N",
+      "shared_shifted_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "split": "train",
+      "scene": "square"
+    },
+    {
+      "name": "V1-S_square-G_3",
+      "frames": 600,
+      "streams": {
+        "top": {
+          "image_directory": "Data/CVMHT_AAAI20/V1-S_square-G_3/frame_sel/top",
+          "frames": 600,
+          "first": "Data/CVMHT_AAAI20/V1-S_square-G_3/frame_sel/top/0001.jpg",
+          "last": "Data/CVMHT_AAAI20/V1-S_square-G_3/frame_sel/top/0600.jpg",
+          "annotation": "Data/annotations/V1-S_square-G_3_top.txt",
+          "annotation_sha256": "219d9f707be46731f80a8c1d028b95d521e2e1c5c36f5e4d1c1df2c5d842538e",
+          "original_annotation_sha256": "59b5630b7cb1105b655968104b66578c3fd9e9a8c56a918c20d23b9b85d98562",
+          "image_shape": [
+            1512,
+            2688,
+            3
+          ],
+          "camera_role": "air_top"
+        },
+        "hor": {
+          "image_directory": "Data/CVMHT_AAAI20/V1-S_square-G_3/frame_sel/hor",
+          "frames": 600,
+          "first": "Data/CVMHT_AAAI20/V1-S_square-G_3/frame_sel/hor/0001.jpg",
+          "last": "Data/CVMHT_AAAI20/V1-S_square-G_3/frame_sel/hor/0600.jpg",
+          "annotation": "Data/annotations/V1-S_square-G_3_hor.txt",
+          "annotation_sha256": "81f7d509207511dacb52bd5ebf7358ad3d5395c1aef16a7beb728d62a599213e",
+          "original_annotation_sha256": "1b9f433523a94890f79cad00e4cbeb084245c90b38cc78aacd342eeadfc0c859",
+          "image_shape": [
+            1512,
+            2688,
+            3
+          ],
+          "camera_role": "ground_head_worn_horizontal"
+        }
+      },
+      "raw_frame_ranges": {
+        "hor_start": 601,
+        "hor_end": 1200,
+        "top_start": 1
+      },
+      "local_time_mapping": "local frame f corresponds to raw hor_start+f-1 and top_start+f-1; GT_txt already uses local frames 1..N",
+      "shared_shifted_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "split": "test",
+      "scene": "square"
+    },
+    {
+      "name": "V2-S_playground_1-G_2",
+      "frames": 600,
+      "streams": {
+        "top": {
+          "image_directory": "Data/CVMHT_AAAI20/V2-S_playground_1-G_2/frame_sel/top",
+          "frames": 600,
+          "first": "Data/CVMHT_AAAI20/V2-S_playground_1-G_2/frame_sel/top/0001.jpg",
+          "last": "Data/CVMHT_AAAI20/V2-S_playground_1-G_2/frame_sel/top/0600.jpg",
+          "annotation": "Data/annotations/V2-S_playground_1-G_2_top.txt",
+          "annotation_sha256": "24e328c837b612856c2c3f986c29f2f6d1ef95f97883a14e3281625d15896a25",
+          "original_annotation_sha256": "18f9b51f1eada4c8269f6490ef320b7e073b2bf3a48772fd3d365bd0e3c84631",
+          "image_shape": [
+            1512,
+            2688,
+            3
+          ],
+          "camera_role": "air_top"
+        },
+        "hor": {
+          "image_directory": "Data/CVMHT_AAAI20/V2-S_playground_1-G_2/frame_sel/hor",
+          "frames": 600,
+          "first": "Data/CVMHT_AAAI20/V2-S_playground_1-G_2/frame_sel/hor/0001.jpg",
+          "last": "Data/CVMHT_AAAI20/V2-S_playground_1-G_2/frame_sel/hor/0600.jpg",
+          "annotation": "Data/annotations/V2-S_playground_1-G_2_hor.txt",
+          "annotation_sha256": "a41af750c0178b65fef431c0534f62ea43c7990d108cbd1e692d92079942fcb2",
+          "original_annotation_sha256": "0f192f65e8537cb3bc3683f06b066729c5f8af4afba83e4b4d60eeff46b67a14",
+          "image_shape": [
+            1512,
+            2688,
+            3
+          ],
+          "camera_role": "ground_head_worn_horizontal"
+        }
+      },
+      "raw_frame_ranges": {
+        "hor_start": 3601,
+        "hor_end": 4200,
+        "top_start": 3601
+      },
+      "local_time_mapping": "local frame f corresponds to raw hor_start+f-1 and top_start+f-1; GT_txt already uses local frames 1..N",
+      "shared_shifted_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "split": "train",
+      "scene": "playground"
+    },
+    {
+      "name": "V2-S_playground_2-G_3",
+      "frames": 600,
+      "streams": {
+        "top": {
+          "image_directory": "Data/CVMHT_AAAI20/V2-S_playground_2-G_3/frame_sel/top",
+          "frames": 600,
+          "first": "Data/CVMHT_AAAI20/V2-S_playground_2-G_3/frame_sel/top/0001.jpg",
+          "last": "Data/CVMHT_AAAI20/V2-S_playground_2-G_3/frame_sel/top/0600.jpg",
+          "annotation": "Data/annotations/V2-S_playground_2-G_3_top.txt",
+          "annotation_sha256": "4acc74f7255aaa6163438760461631621066e4b0b19b0b09b11908053770d8ee",
+          "original_annotation_sha256": "42a0eb1f35949f8b7f763b71ed1cdc6249b1693d967de88be439cd30f519e712",
+          "image_shape": [
+            1512,
+            2688,
+            3
+          ],
+          "camera_role": "air_top"
+        },
+        "hor": {
+          "image_directory": "Data/CVMHT_AAAI20/V2-S_playground_2-G_3/frame_sel/hor",
+          "frames": 600,
+          "first": "Data/CVMHT_AAAI20/V2-S_playground_2-G_3/frame_sel/hor/0001.jpg",
+          "last": "Data/CVMHT_AAAI20/V2-S_playground_2-G_3/frame_sel/hor/0600.jpg",
+          "annotation": "Data/annotations/V2-S_playground_2-G_3_hor.txt",
+          "annotation_sha256": "15b6a7c846fe9e605192b928e655db385daea3d50e139206717ce38559633c2d",
+          "original_annotation_sha256": "38045cead551bb3ec01fc7cac0b308498cee22f01def24b6bbf4c02a427c9a79",
+          "image_shape": [
+            1512,
+            2688,
+            3
+          ],
+          "camera_role": "ground_head_worn_horizontal"
+        }
+      },
+      "raw_frame_ranges": {
+        "hor_start": 1801,
+        "hor_end": 2400,
+        "top_start": 1801
+      },
+      "local_time_mapping": "local frame f corresponds to raw hor_start+f-1 and top_start+f-1; GT_txt already uses local frames 1..N",
+      "shared_shifted_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "split": "test",
+      "scene": "playground"
+    }
+  ],
+  "camera_order": [
+    "top",
+    "hor"
+  ],
+  "identity_mapping": "canonical_id=official_id+1, applied identically to both cameras",
+  "shared_image_policy": "retain_all_training_frames_as_explicitly_requested",
+  "training_synchronized_frames": 8400,
+  "test_synchronized_frames": 3300,
+  "shared_image_hashes": 2100,
+  "affected_train_synchronized_windows": 3000,
+  "limitations": [
+    "User explicitly retained shared train/test images. This is not a leakage-free holdout or unseen-scene generalization test.",
+    "All five scenes appear in both train and test; no separate validation set was requested.",
+    "These video pairs have previously been inspected/evaluated. This is a new training protocol, not the previous all-15 external test."
+  ],
+  "source_manifest_sha256": "b9a5c3bbcf820803e50567ff082da4eee5d1ecd0f6da0d11343ca12fee002720",
+  "source_full_image_audit_sha256": "0c7f93d7fdaf3cf489f45fcf7a7606831e442f73125eb11ec32afa5be5d828f3"
+}
